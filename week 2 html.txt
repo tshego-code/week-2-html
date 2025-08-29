@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO & Accessibility -->
+  <title>Enhanced HTML5 Content & Forms - Tshegofatso Moloto</title>
+  <meta name="description" content="An HTML5 page demonstrating lists, tables, media, and a complete accessible form by Tshegofatso Moloto.">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>HTML5 Advanced Content & Form Demo</h1>
+    <p>Created by <strong>Tshegofatso Moloto</strong></p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Section: Lists -->
+    <section aria-labelledby="lists-heading">
+      <h2 id="lists-heading">My Favorite Programming Languages</h2>
+      <ul>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>HTML5 & CSS3</li>
+        <li>SQL</li>
+      </ul>
+
+      <h3>Reasons I Like Them</h3>
+      <ol>
+        <li>Python: Easy to read and great for data tasks.</li>
+        <li>JavaScript: Makes web pages interactive.</li>
+        <li>HTML5 & CSS3: Structure and style web content.</li>
+        <li>SQL: Manage and query databases efficiently.</li>
+      </ol>
+    </section>
+
+    <!-- Section: Table -->
+    <section aria-labelledby="table-heading">
+      <h2 id="table-heading">Course Schedule</h2>
+      <table border="1" summary="Weekly course schedule">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Course</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>HTML & CSS</td>
+            <td>10:00 - 12:00</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>JavaScript Basics</td>
+            <td>13:00 - 15:00</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>Database Management</td>
+            <td>09:00 - 11:00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section: Media -->
+    <section aria-labelledby="media-heading">
+      <h2 id="media-heading">Sample Media</h2>
+      <figure>
+        <img src="https://via.placeholder.com/400x200" alt="Sample HTML5 Media Image" width="400">
+        <figcaption>An example image demonstrating media embedding.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Section: Form -->
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">User Registration Form</h2>
+      <form action="#" method="post" novalidate>
+        <!-- Personal Details -->
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3" value="Tshegofatso Moloto">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required value="tshegofatsomoloto@example.com">
+
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="10" max="100" required>
+        </fieldset>
+
+        <!-- Account Details -->
+        <fieldset>
+          <legend>Account Details</legend>
+
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" placeholder="Choose a username" required minlength="4">
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" placeholder="Enter a strong password" required pattern=".{6,}">
+
+          <label for="confirm">Confirm Password:</label>
+          <input type="password" id="confirm" name="confirm" placeholder="Re-enter your password" required pattern=".{6,}">
+        </fieldset>
+
+        <!-- Preferences -->
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <label for="newsletter">Subscribe to newsletter:</label>
+          <input type="checkbox" id="newsletter" name="newsletter" checked>
+
+          <label for="gender">Gender:</label>
+          <select id="gender" name="gender" required>
+            <option value="">Select...</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="bio">Short Bio:</label>
+          <textarea id="bio" name="bio" placeholder="Tell us something about yourself" rows="4"></textarea>
+        </fieldset>
+
+        <!-- Submit -->
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Tshegofatso Moloto. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
